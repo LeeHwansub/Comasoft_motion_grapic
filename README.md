@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Comasoft_motion_grapic
 
 COMASOFT 홈페이지 인트로 모션 (시안 COMASOFT4 기준, **5초 / 16:9**).
@@ -42,3 +43,6 @@ git show 'f2a68ae:web/v5/review/comasoft-intro-v5-light.mp4' >| web/v5/review/co
 - 시안 원본: 로컬 `_box/` (gitignore)
 
 기획·작업 기록은 Notion `Comasoft_motion Grapic` 페이지를 본다.
+=======
+# Comasoft_motion_grapic
+>>>>>>> organization/main

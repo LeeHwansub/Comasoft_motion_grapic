@@ -12,3 +12,4 @@ web/v5/review/
 *.webm
 
 .DS_Store
+_history/
